@@ -43,9 +43,7 @@ Préstamo 01/12/2026, 3 días (límite 04/12/2026), devolución 08/12/2026: 4 d�
 
 
 
-\### 4. Resultado final
 
-!\[Captura 4](capturas/prestamo4.png)
 
 
 
