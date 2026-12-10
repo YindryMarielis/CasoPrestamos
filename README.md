@@ -28,25 +28,18 @@ Préstamo 01/12/2026, 3 días (límite 04/12/2026), devolución 08/12/2026: 4 d�
 
 
 
-\## Capturas
+### 1. Registro del préstamo
+![Captura 1](capturas/prestamo.png)
 
+### 2. Confirmación y fecha límite
+![Captura 2](capturas/prestamo2.png)
 
+### 3. Cálculo de devolución y mora
+![Captura 3](capturas/prestamo3.png)
 
-\### 1. Registro del préstamo
+### 4. Resultado final
+![Captura 4](capturas/prestamo4.png)
 
-!\[Captura 1](capturas/prestamo.png)
-
-
-
-\### 2. Confirmación y fecha límite
-
-!\[Captura 2](capturas/prestamo2.png)
-
-
-
-\### 3. Cálculo de devolución y mora
-
-!\[Captura 3](capturas/prestamo3.png)
 
 
 
